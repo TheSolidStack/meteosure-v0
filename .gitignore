@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.idea/
+pnpm-lock.yaml
+.env
+packages/**/node_modules
+packages/**/.env
+packages/**/pnpm-lock.yaml
+packages/**/dist
+
+# Pulse
+packages/pulse/dist
+packages/pulse/.env
+packages/pulse/docker-compose.yml
+packages/pulse/pnpm-lock.yaml
+packages/pulse/node_modules
